@@ -1,0 +1,22 @@
+{
+  "name": "span-mark-lab",
+  "version": "1.0.1",
+  "description": "Span mark layout",
+  "main": "index.js",
+  "scripts": {
+    "test": "tape test.js"
+  },
+  "keywords": [
+    "turf",
+    "distance",
+    "miles",
+    "km"
+  ],
+  "license": "MIT",
+  "devDependencies": {
+    "tape": "^3.5.0"
+  },
+  "dependencies": {
+    "turf-invariant": "^1.0.2"
+  }
+}
